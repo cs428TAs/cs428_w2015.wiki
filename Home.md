@@ -15,3 +15,4 @@
 12. [Creative Writer Version Control](https://github.com/cs428TAs/cs428/wiki/Creative-Writer-Version-Control)
 13. [BYU LearningSuite App for Android](https://github.com/cs428TAs/cs428/wiki/BYU-LearningSuite-Android-App)
 14. [Starving Student Recipe Manager]()
+15. [PhotoHunt: A Social Photo Scavenger Hunt Game](https://github.com/cs428TAs/cs428/wiki/PhotoHunt:--A-Social-Photo-Scavenger-Hunt-Game)
