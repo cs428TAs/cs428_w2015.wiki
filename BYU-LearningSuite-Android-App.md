@@ -1,5 +1,3 @@
-# BYU LearningSuite App for Android
-
 Currently, BYU LearningSuite is only accessible via web browser. While it is true that most Android devices have internet browsers, it is also true that the LearningSuite website functions poorly on mobile devices. Thus, a LearningSuite App would be the perfect bridge: it would allow users to access LearningSuite information quickly and easily from anywhere without needing to be seated in front of a full-blown computer.
 
 ### General App Overview
