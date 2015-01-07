@@ -8,5 +8,6 @@ Scripts in C# or JavaScript (option to use both)
 
 # Interested People
 Kevin MacMaster
+Joseph Hoehne
 
 Regan Ross
