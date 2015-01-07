@@ -4,8 +4,10 @@ Playing together is a great way to build relationships, make new friends, and ev
 ### What we'll build
 We'll build the framework and libraries to allow for games to be created and played as described above. By framework, I mean something that will do the nitty-gritty technical stuff like establish communication between clients. Libraries will be used to define standard interactions so that other programmers don't have to, like how cards work or sending chat messages between players. As part of the MVP we will also create a game or two to demonstrate the capabilities of the system. 
 
-Interested People
+## Interested People
 
 Brian Campbell
 
 Regan Ross
+
+David Wardell
