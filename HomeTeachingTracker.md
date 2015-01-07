@@ -5,3 +5,5 @@ A major pain point for those in leadership positions in LDS Elders Quorums is be
 Colby Clark  
   
 Seung-Hee, Yang
+
+Joseph Cotton
