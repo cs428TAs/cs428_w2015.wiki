@@ -8,4 +8,3 @@
 5. [GitTracker](https://github.com/cs428TAs/cs428/wiki/GitTracker)
 6. [Political Activism Portal](https://github.com/cs428TAs/cs428/wiki/Political-Activism-Portal)
 7. [Digital Board Game Framework](https://github.com/cs428TAs/cs428/wiki/Digital-Board-Game-Framework)
-8. [Online-Student-Flea-Market](https://github.com/cs428TAs/cs428/wiki/Online-Student-Flea-Market)
