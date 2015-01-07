@@ -27,3 +27,6 @@ I believe that the following additional features will allow the app to really be
 ### Conclusion
 
 Overall, I want the LearningSuite Android app to provide BYU students with a much more comfortable and usable alternative to the LearningSuite website we have to put up with today.
+
+
+### Interested People
