@@ -5,3 +5,4 @@
 2. [BudgetTracker](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
 3. [HomeTeachingTracker](https://github.com/cs428TAs/cs428/wiki/HomeTeachingTracker)
 4. [ScoutingTracker (or Young Women's Personal Progress Tracker)](https://github.com/cs428TAs/cs428/wiki/ScoutingTracker-(or-Young-Women's-Personal-Progress-Tracker))
+5. [GitTracker](https://github.com/cs428TAs/cs428/wiki/GitTracker)
