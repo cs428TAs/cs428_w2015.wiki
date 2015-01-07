@@ -5,4 +5,6 @@
 
 2. Idea Two (linked to page describing Idea Two)
 
+3. [Genealogy Assistant](https://github.com/cs428TAs/cs428/wiki/Geneology-Assistant)
+
 
