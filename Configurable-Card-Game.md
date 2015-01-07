@@ -6,6 +6,8 @@ I think it would be cool to have several different but compatible interfaces for
 
 The game is fairly simple, but it also alows for a variety of strategies might be fun to program AIs for. These could be used as players in normal games, or set against each other to see which one's best.
 
+If we're feeling adventurous we could expand the system to support other card games entirely.
+
 ### Interested People
 
 * Colin Thompson
