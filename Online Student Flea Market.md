@@ -2,4 +2,4 @@
 
 **Duration** - One semester
 
-**Requirement** - HTML, CSS, Javascript, SQL, PHP, Photoshop, etc
+**Requirement** - HTML, CSS, Javascript, SQL, PHP, Photoshop
