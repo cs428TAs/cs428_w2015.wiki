@@ -2,7 +2,7 @@
 Scroll Thief (working title) is a 3D puzzle/adventure game where the player controls a ninja whose mission is to sneak into an enemy shogun's estate and steal his battle plans (a scroll).  
 
 Below is a link to a video demo of Scroll Thief in its current state.  
-[Scroll Thief Video Demo](http://youtu.be/cZkA2Iofrbc)  
+[Scroll Thief video demo](http://youtu.be/cZkA2Iofrbc)  
 
 ## Let's enhance and expand it  
 This game was made with very restricted resources (mostly time and manpower), and many features that were originally intended had to be cut. There are also a couple of bugs in the engine, which was built from scratch.  
@@ -20,4 +20,7 @@ This game was made with very restricted resources (mostly time and manpower), an
 * Anything else we think of that would improve the player experience
 
 ### Details  
-The game is written in Java, and uses OpenGL. Currently, it supports Xbox controllers for Windows, but it might be a good idea to add keyboard controls too, so people who don't have access to a controller can still play. The more people on the team, the more ambitious we can be with the enhancements.
+The game is written in Java, and uses OpenGL. Currently, it supports Xbox controllers for Windows, but it might be a good idea to add keyboard controls too, so people who don't have access to a controller can still play. The more people on the team, the more ambitious we can be with the enhancements.  
+
+### People interested  
+Jon Pimentel
