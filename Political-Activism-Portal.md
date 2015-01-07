@@ -6,5 +6,6 @@ We're going to build a website where people involved in politics can post about 
 
 ### Interested people
 Brian Campbell 
-David Wardell 
 Seung-Hee, Yang
+
+David Wardell 
