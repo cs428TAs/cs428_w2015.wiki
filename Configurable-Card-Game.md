@@ -8,6 +8,8 @@ The game is fairly simple, but it also allows for a variety of strategies might 
 
 If we're feeling adventurous we could expand the system to support other card games entirely.
 
+I would like to do this project using Python for the server and the CLI and ncurses interfaces. Maybe Java or Python for the desktop client. The webapp would obviously be mostly Javascript, and mobile apps would probably be in Java or Objective-C.
+
 ### Interested People
 
 * Colin Thompson
