@@ -1,6 +1,6 @@
 # Welcome to the CS-428 wiki!
 ## We will use this wiki to host the Kickstarter. After the projects have either been funded or dropped, this site will hold the links to each project's Github page.
 ## Kickstarter Projects
-1.[Genealogy Assistant](https://github.com/cs428TAs/cs428/wiki/Geneology-Assistant)
+1. [Genealogy Assistant](https://github.com/cs428TAs/cs428/wiki/Geneology-Assistant)
 
 
