@@ -9,3 +9,4 @@
 6. [Political Activism Portal](https://github.com/cs428TAs/cs428/wiki/Political-Activism-Portal)
 7. [Digital Board Game Framework](https://github.com/cs428TAs/cs428/wiki/Digital-Board-Game-Framework)
 8. [Sub Hunt Video Game](https://github.com/cs428TAs/cs428/wiki/Sub-Hunt-Video-Game)
+9. [ResearchMe](https://github.com/cs428TAs/cs428/wiki/ResearchMe)
