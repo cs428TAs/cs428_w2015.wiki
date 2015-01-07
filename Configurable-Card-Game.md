@@ -4,7 +4,7 @@ I would like to create an online version of this game that allows for any variat
 
 I think it would be cool to have several different but compatible interfaces for the game, for example a plain CLI, an [ncurses](https://en.wikipedia.org/wiki/Ncurses) interface, a desktop client, an in-browser webapp, and mobile apps, all using a common API that also allows for others to develop their own. (Obviously we wouldn't have to do all of these if we don't want to.)
 
-The game is fairly simple, but it also alows for a variety of strategies might be fun to program AIs for. These could be used as players in normal games, or set against each other to see which one's best.
+The game is fairly simple, but it also allows for a variety of strategies might be fun to program AIs for. These could be used as players in normal games, or set against each other to see which one's best.
 
 If we're feeling adventurous we could expand the system to support other card games entirely.
 
