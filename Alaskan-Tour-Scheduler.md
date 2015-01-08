@@ -6,4 +6,5 @@ My proposal is to make a web service that handles all of this information in a s
 This project will need people with server and back end skills to people who are user-design friendly.  HTML, CSS, and Javascript would be needed for frontend. Backend we will want to come up with a plan to keep it easy to maintain and sleek. If you choose this project, it could very easily be a project that develops into a continuing company past this semester. 
 ##People Interested:
 -Russell Smith
+
 -Trent Jones
