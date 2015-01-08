@@ -28,3 +28,4 @@
 25. [3D Game Engine](https://github.com/cs428TAs/cs428/wiki/3D-Game-Engine)
 26. [Local Deals](https://github.com/cs428TAs/cs428/wiki/Local-Deals)
 27. [Alaskan Tour Tracker](https://github.com/cs428TAs/cs428/wiki/Alaskan-Tour-Scheduler)
+28. [Register BYU](https://github.com/cs428TAs/cs428/wiki/Register-BYU)
