@@ -10,3 +10,5 @@ The minimum viable product would be used be an eye doctor's office to handle inc
 CJ Campbell
 
 Regan Ross
+Nick Martin
+Cameron Hartmann
