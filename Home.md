@@ -18,3 +18,4 @@
 15. [PhotoHunt: A Social Photo Scavenger Hunt Game](https://github.com/cs428TAs/cs428/wiki/PhotoHunt:--A-Social-Photo-Scavenger-Hunt-Game)
 16. [Configurable Card Game](https://github.com/cs428TAs/cs428/wiki/Configurable-Card-Game)
 17. [Timeline App](https://github.com/cs428TAs/cs428/wiki/Timeline-App)
+18. [Bitcoin Exchange](https://github.com/cs428TAs/cs428/wiki/Bitcoin-Exchange)
