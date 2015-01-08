@@ -12,7 +12,7 @@ Because it could be really fun. There are only a few bitcoin matching engines th
 
 ## Technical Details
 
-I would really like to use a language with a bit more _kick_. I would like to use Scala or Clojure (Java is fine too), because I have a lot of experience with those languages, but that's obviously up for discussion. Buttercoin.com (a YC backed company) is also working on an open sourced Bitcoin matching engine in Scala (could be a good reference). No PHP. Hard stop.
+I would really like to use a language with a bit more _kick_. I would like to use Scala or Clojure (Java is fine too), because I have a lot of experience with those languages, but that's obviously up for discussion. Buttercoin.com (a YC backed company) is also working on an open sourced Bitcoin matching engine in Scala (could be a good reference). No PHP. Full stop.
 
 ## Cool Links
 
