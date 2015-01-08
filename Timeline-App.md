@@ -9,3 +9,5 @@ This is a project I have been thinking about for a while and plan to definitely 
 #Interested People
 
 Trent Jones
+
+Russell Smith
