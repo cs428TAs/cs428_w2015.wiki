@@ -26,3 +26,4 @@
 23. [Crowd Sourced Idea Repository](https://github.com/cs428TAs/cs428/wiki/Crowd-Sourced-Idea-Repository)
 24. [Dominion AI Competition](https://github.com/cs428TAs/cs428/wiki/Dominion-AI-Competition)
 25. [3D Game Engine](https://github.com/cs428TAs/cs428/wiki/3D-Game-Engine)
+26. [Local Deals](https://github.com/cs428TAs/cs428/wiki/Local-Deals)
