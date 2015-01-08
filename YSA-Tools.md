@@ -6,5 +6,7 @@ Feature Ideas:
 - Drag and drop callings board so bishoprics and presidents can easily plan out callings. Includes picture of member. Shows members without callings, or with too many callings. Also only shows members that pertain to a quorum/relief society when a president is using it.
 - Similar drag and drop boards for organizing FHE groups and home/visiting teaching.
 - Communication hub for making sure the right members get the right texts/emails/notifications for the corresponding activity depending on their calling/quorum/RS/FHE group/etc. Possible links to Facebook groups using API. Message Board for discussion.
+
+
 # Interested in Participating
 Adam Johnson
