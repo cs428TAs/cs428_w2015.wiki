@@ -32,4 +32,4 @@
 29. [Brandon Sanderson Superfan app (Mistborn llamas?)](https://github.com/cs428TAs/cs428/wiki/Brandon-Sanderson-Superfan-app-(Mistborn-llamas%3F))
 30. [Choose your own Adventure Books](https://github.com/cs428TAs/cs428/wiki/Choose-Your-Own-Adventure-Book)
 31. [Rebuild a 2-D platformer in Unity](https://github.com/cs428TAs/cs428/wiki/Rebuild-a-2-d-platformer-in-Unity)
-32. [Customizable E-books](https://github.com/cs428TAs/cs428/wiki/Customizable-Ebooks
+32. [Customizable E-books](https://github.com/cs428TAs/cs428/wiki/Customizable-Ebooks)
