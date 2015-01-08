@@ -45,6 +45,8 @@ Note: It would still be necessary for the app to have a local database of recipe
 
 Joseph Cotton
 
-Trent Jones  
+Trent Jones
+  
 Sean Muir
+
 Jeremy London
