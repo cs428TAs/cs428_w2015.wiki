@@ -8,3 +8,5 @@ Preferences: C# or Java
 Kevin MacMaster
 
 Aaron Alder
+
+Trent Jones
