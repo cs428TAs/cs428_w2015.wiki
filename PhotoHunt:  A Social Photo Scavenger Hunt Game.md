@@ -6,4 +6,5 @@ Additional Ideas:
 Submitted by Colter Anderson
 
 Adam Christiansen
+
 Adam Staples
