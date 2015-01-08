@@ -3,6 +3,7 @@ Class registration at BYU is a huge pain
 
 # The Solution
 With a team of 428 students we built [RegisterBYU.com](registerbyu.com). 
+
 Features
 * Quick and intuitive interface
 * Easily search catalog
