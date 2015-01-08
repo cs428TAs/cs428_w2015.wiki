@@ -30,3 +30,4 @@
 27. [Alaskan Tour Tracker](https://github.com/cs428TAs/cs428/wiki/Alaskan-Tour-Scheduler)
 28. [Register BYU](https://github.com/cs428TAs/cs428/wiki/Register-BYU)
 29. [Brandon Sanderson Superfan app (Mistborn llamas?)](https://github.com/cs428TAs/cs428/wiki/Brandon-Sanderson-Superfan-app-(Mistborn-llamas%3F))
+30. [Choose your own Adventure Books](https://github.com/cs428TAs/cs428/wiki/Choose-Your-Own-Adventure-Book)
