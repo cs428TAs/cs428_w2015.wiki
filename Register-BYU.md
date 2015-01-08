@@ -1,6 +1,8 @@
 # The Problem
-Class registration at BYU is a huge pain
+Class registration at BYU is a huge pain.
+
 Takes an average of 46 clicks, 12 page refreshes, 5 new windows to register for 15 credits.
+Even harder to find the class you want.
 
 # The Solution
 With a team of 428 students we built [RegisterBYU.com](registerbyu.com). 
