@@ -18,3 +18,5 @@ Regan Ross
 Joey Hovik
 
 Nathan Watterson
+
+Chase Davies
