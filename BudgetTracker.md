@@ -5,3 +5,4 @@ This program would provide a web-based budgeting app following the â€œenvelopeâ€
 Colby Clark  
 Sean Muir  
 Adam Christiansen
+Adam Staples
