@@ -8,3 +8,5 @@ The minimum viable product would be used be an eye doctor's office to handle inc
 
 ## Potential Team Members
 CJ Campbell
+
+Regan Ross
