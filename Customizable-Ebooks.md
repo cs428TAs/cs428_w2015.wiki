@@ -1,0 +1,1 @@
+Customizable ebooks are ebooks that you can customize with names of friends, family, enemies, etc.
