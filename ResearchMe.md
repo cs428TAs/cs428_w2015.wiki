@@ -8,7 +8,7 @@ As a result, 23andMe has stopped providing any kind of interpretation and provid
 The difficulty for a customer is knowing how to start researching their own genetic profile based on the raw data provided. 
 
 ## The Product
-I would like to provide a research assistance tool. There are several APIs available, for example, in the PubMed database. The product would likely be a web app, chrome extension, or similar browser tool where the user can upload their raw data file, it would be parsed, and the app would organize the data and provide links not only to information about various mutations, but also use a heuristic for providing reputable articles from PubMed (for example, ranking an article about a specific mutation based on the number of other articles that cite it. 
+I would like to provide a research assistance tool. There are several APIs available, for example, in the PubMed database. The product would likely be a web app, chrome extension, or similar browser tool where the user can upload their raw data file, it would be parsed, and the app would organize the data and provide links not only to information about various mutations, but also use a heuristic for providing reputable articles from PubMed (for example, ranking an article about a specific mutation based on the number of other articles that cite it). 
 
 It would not transmit any of the user's data over the internet; it would use local browser storage to store the users genetic file. It would not provide an interpretation of the genetic results; rather, it would give pointers to articles where a user can learn more about what a specific mutation means, including diseases, disorders, or syndromes that have been associated with a mutation. 
 
