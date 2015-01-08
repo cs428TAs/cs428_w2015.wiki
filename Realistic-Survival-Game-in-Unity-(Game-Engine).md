@@ -2,12 +2,15 @@
 There are lots of "Survival" games where you run around with a gun and shot zombies.  This will focus instead on real survival situations (wilderness, nation collapse, emp, etc) depending on what everyone in the group is interested in.
 
 # Framework
-Unity Game Engine (free download) 
+Unity Game Engine (free download)
+
 Scripts in C# or JavaScript (option to use both)
+
 2D/3D game: 2D will have more focus on playable content while 3D will be lots of model building
 
 # Interested People
 Kevin MacMaster
+
 Joseph Hoehne
 
 Regan Ross
