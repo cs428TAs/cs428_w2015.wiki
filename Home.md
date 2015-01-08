@@ -20,5 +20,5 @@
 17. [Timeline App](https://github.com/cs428TAs/cs428/wiki/Timeline-App)
 18. [Bitcoin Exchange](https://github.com/cs428TAs/cs428/wiki/Bitcoin-Exchange)
 19. [Who Dat? (An app to remember all the people you meet)](https://github.com/cs428TAs/cs428/wiki/Who-dat%3F-(An-app-to-remember-all-the-people-you-meet))
-20. [Presription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
+20. [Prescription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
 21. [Social Gospel Study App](https://github.com/cs428TAs/cs428/wiki/Social-Gospel-Study-App)
