@@ -23,3 +23,4 @@
 20. [Prescription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
 21. [Social Gospel Study App](https://github.com/cs428TAs/cs428/wiki/Social-Gospel-Study-App)
 22. [YSA Tools](https://github.com/cs428TAs/cs428/wiki/YSA-Tools)
+23. [Crowd Sourced Idea Repository](https://github.com/cs428TAs/cs428/wiki/Crowd-Sourced-Idea-Repository)
