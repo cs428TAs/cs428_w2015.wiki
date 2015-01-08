@@ -5,3 +5,7 @@ There would be two parts to this application. First, users would be able to make
 Second, there would also be large, wiki-style timelines that all users could collaborate on. These would be timelines that affect everybody such as world history, the histories of individual nations or corporations, important figures, etc. I have a vision of being able see clearly on one screen what was happening around the world on the day that I was born. This would be an effective tool for history classes, and there would be great applications for ancestry work as well.
 
 This is a project I have been thinking about for a while and plan to definitely finish one day. I would love for this class to be a place to get it started, and I hope others can see the exciting and fascinating possibilities.
+
+#Interested People
+
+Trent Jones
