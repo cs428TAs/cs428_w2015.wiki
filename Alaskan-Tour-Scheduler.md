@@ -10,3 +10,5 @@ This project will need people with server and back end skills to people who are 
 -Trent Jones
 
 -Cameron Hartmann
+
+-Peter Anderson
