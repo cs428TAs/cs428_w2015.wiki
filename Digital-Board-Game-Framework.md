@@ -19,3 +19,5 @@ Peter Anderson
 Jeffrey Angell
 
 Wyatt Hepler
+
+Cory Kirkland
