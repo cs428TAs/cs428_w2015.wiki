@@ -5,12 +5,9 @@ There would be room for creative work too, like building new levels, mechanics, 
 
 #Supporters:
 
-Ben Coffman
-
-Jeffrey Angell
-
-Chase Davies
-
-Schuyler Goodman
-
-Brady Kelley
+* Ben Coffman
+* Jeffrey Angell
+* Chase Davies
+* Schuyler Goodman
+* Brady Kelley
+* Colin Thompson
