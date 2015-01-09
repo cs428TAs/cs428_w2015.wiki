@@ -29,5 +29,5 @@ Brainstorm and make the registration experience even better
 # People Interested
 
 
-Contact Keith Halterman - keithhalterman@gmail.com
+Contact Keith Halterman - keithhalterman@gmail.com  
 Mario Garcia
