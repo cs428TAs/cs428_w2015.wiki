@@ -9,5 +9,5 @@ It is good for the community because they can express their ideas and hopefully 
 These Ideas could very well be the beginning of some awesome Kickstarter campaigns. Or an existing company may very well put it's own idea up to get crowd sourced feedback and direction on how it should design it's newest project. Since anyone can see the projects our application will help promote commercial competition and whoever makes the best product will be the most successful. This is great for the customer because he will get a high quality product at a reasonable price.
 
 ##Interested Team Members:
-Andrew Hyte
-Jeffrey Angell
+- Andrew Hyte
+- Jeffrey Angell
