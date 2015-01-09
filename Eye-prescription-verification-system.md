@@ -4,7 +4,7 @@ This is a prototype with the potential to become a real startup. There is a need
 This service will potentially take advantage of technologies such as Interactive Voice Response (IVR) phone systems, Voice-Recognition, Optical Character Recognition (OCR) and digital fax integration.
 
 ## MVP
-The minimum viable product would be used be an eye doctor's office to handle incoming prescription requests via fax and/or phone, and compile a daily prescription request list for the doctor to review and respond to.
+The minimum viable product would be used in an eye doctor's office to handle incoming prescription requests via fax and/or phone, and compile a daily prescription request list for the doctor to review and respond to.
 
 ## Potential Team Members
 - CJ Campbell
