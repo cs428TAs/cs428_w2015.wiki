@@ -14,7 +14,8 @@ Features
 * Register for classes
 * Shows conflicts in schedule 
 * Link to RateMyProfessor
-* Elastic load balancing keeps the website lightning fast 
+* Elastic load balancing keeps the website lightning fast
+ 
 This semester we launched and had over 11,000 page views. 
 We've been working with the Registrar's office and OIT to get the system adopted by the University. 
 
