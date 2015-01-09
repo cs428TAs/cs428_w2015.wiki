@@ -28,3 +28,5 @@ Jeremy London
 Ben Coffman
 
 Nathan Watterson
+
+Schuyler Goodman
