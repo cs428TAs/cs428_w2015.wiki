@@ -6,11 +6,7 @@ Preferences: C# or Java
 
 # People Interested
 - Kevin MacMaster
-
 - Aaron Alder
-
 - Trent Jones
-
 - Brent Roberts
-
 - Darian Ramage
