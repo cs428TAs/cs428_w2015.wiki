@@ -11,3 +11,4 @@ Preferences: C# or Java
 - Brent Roberts
 - Darian Ramage
 - Ryan Palmer
+- Daniel Ricks
