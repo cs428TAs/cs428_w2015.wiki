@@ -21,7 +21,6 @@ We've been working with the Registrar's office and OIT to get the system adopted
 Built in AngularJS with a Java back-end
 
 Currently hosted on AWS with elastic load balancing. 
-
 (Amazon is sponsoring the project by giving us unlimited free AWS)  
 
 # Work to be done
