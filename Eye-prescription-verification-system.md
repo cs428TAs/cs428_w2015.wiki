@@ -15,3 +15,4 @@ The minimum viable product would be used be an eye doctor's office to handle inc
 - Darian Ramage
 - Brent Roberts
 - Joseph Cotton
+- Joseph Hovik
