@@ -10,5 +10,3 @@ Brian Campbell
 Seung-Hee, Yang 
 
 David Wardell
-
-Joseph Cotton
