@@ -7,8 +7,7 @@ The interface is confusing and annoying
 With a team of CS 428 students we built [RegisterBYU.com](registerbyu.com). 
 
 Average of 15 clicks, 0 page refreshes, 0 new windows to register for 15 credits
-
-See the [Video](https://www.youtube.com/watch?v=0wVk-w1oHp8)
+([Video](https://www.youtube.com/watch?v=0wVk-w1oHp8))
 
 Features
 * Quick and intuitive interface
