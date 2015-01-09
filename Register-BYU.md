@@ -17,6 +17,7 @@ Features
 * Link to RateMyProfessor
 This semester we launched and had over 11,000 page views. 
 We've been working with the Registrar's office and OIT to get the system adopted by the University. 
+
 Built in AngularJS with a Java back-end
 
 # Work to be done
