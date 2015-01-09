@@ -13,3 +13,4 @@ I want to create an app that can help you remember people's names.
 - Adam Christiansen
 - Mario Garcia
 - Ben Coffman
+- Mike Seeley
