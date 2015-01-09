@@ -20,3 +20,5 @@ This project will need people with server and back end skills to people who are 
 - Joseph Cotton
 
 - Andrew Hyte
+
+- Seung-Hee, Yang
