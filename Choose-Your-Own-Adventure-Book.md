@@ -10,5 +10,4 @@ This tool would function best as a web app. This class is one of the few the off
 Nicolas Pineda  
 Teancum Besendorfer  
 Taft Sandbakken
-
 Kevin Hinton
