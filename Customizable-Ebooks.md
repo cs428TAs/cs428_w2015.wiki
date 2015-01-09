@@ -20,5 +20,12 @@ One of the harder parts of this service will be marketing. As such, we may have 
 
 The technologies involved in this server will vary, as we will have a web server and automation scripts, as well as any other programs that we find necessary.
 
+There are tens of thousands, if not hundreds of thousands, of books in the public domain in the USA. Some popular titles include:
+- Pride and Prejudice
+- The Count of Monte Cristo
+- The Adventures of Huckleberry Finn
+- Little Women
+A more complete list can be found [here](http://www.goodreads.com/shelf/show/public-domain)
+
 # Votes
 - Jeffrey Angell
