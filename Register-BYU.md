@@ -41,3 +41,4 @@ Currently hosted on AWS with elastic load balancing.
 * Joseph Hoehne  
 * Sean Muir
 * Joseph Lyon
+* Josh Patrick
