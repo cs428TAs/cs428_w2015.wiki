@@ -28,3 +28,5 @@ Colter Anderson
 Wyatt Hepler
 
 Bill McGreaham
+
+Daniel Ricks
