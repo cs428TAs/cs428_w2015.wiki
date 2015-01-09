@@ -14,3 +14,4 @@ The minimum viable product would be used be an eye doctor's office to handle inc
 - Colter Anderson
 - Darian Ramage
 - Brent Roberts
+- Joseph Cotton
