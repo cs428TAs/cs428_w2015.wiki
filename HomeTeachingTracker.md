@@ -9,3 +9,5 @@ Seung-Hee, Yang
 Reed Wilson
 
 Ryan Palmer
+
+Cory Kirkland
