@@ -5,12 +5,12 @@ Keeping track of changes why working on a creative piece can be difficult, espec
 Preferences: C# or Java
 
 # People Interested
-Kevin MacMaster
+- Kevin MacMaster
 
-Aaron Alder
+- Aaron Alder
 
-Trent Jones
+- Trent Jones
 
-Brent Roberts
+- Brent Roberts
 
-Darian Ramage
+- Darian Ramage
