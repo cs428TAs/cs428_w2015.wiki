@@ -10,4 +10,5 @@ There would be room for creative work too, like building new levels, mechanics, 
 * Chase Davies
 * Schuyler Goodman
 * Brady Kelley
-* Colin Thompson
+* Colin Thompson  
+* Jon Pimentel
