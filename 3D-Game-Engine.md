@@ -14,7 +14,7 @@ The other reason to choose Rust is that there is already a set of libraries for 
 
 ![](https://github.com/PistonDevelopers/hematite/blob/master/screenshot.png)
 
-Another reason to use Rust is that it's first forwards compatible version is coming out this month. Now is the best time to learn Rust: what you learn and code you write will be valid for years in the future. Now is the time for Rust's killer apps to be created, like Ruby on Rails was for Ruby.
+Another reason to use Rust is that its first forwards compatible version is coming out this month. Now is the best time to learn Rust: what you learn and code you write will be valid for years in the future. Now is the time for Rust's killer apps to be created, like Ruby on Rails was for Ruby.
 
 ## Features With the Most Room for Improvement
 
