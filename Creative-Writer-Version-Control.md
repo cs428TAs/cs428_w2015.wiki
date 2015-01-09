@@ -10,6 +10,7 @@ Preferences: C# or Java
 - Trent Jones
 - Brent Roberts
 - Darian Ramage
+- Mike Seeley
 - Ryan Palmer
 - Daniel Ricks
 - Steven Billings
