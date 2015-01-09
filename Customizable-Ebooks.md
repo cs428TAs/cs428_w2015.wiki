@@ -10,5 +10,5 @@ One of the harder parts of this service will be marketing. As such, we may have 
 
 The technologies involved in this server will vary, as we will have a web server and automation scripts, as well as any other programs that we find necessary.
 
-People interested in this idea:
+# Votes:
 Jeffrey Angell
