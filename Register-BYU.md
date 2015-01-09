@@ -1,4 +1,4 @@
-# Class registration at BYU is a huge pain
+# Class registration is Awful
 Takes an average of 46 clicks, 12 page refreshes, 5 new windows to register for 15 credits.
 Even harder to find the class you want
 The interface is confusing and annoying 
