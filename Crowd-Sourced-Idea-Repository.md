@@ -12,3 +12,4 @@ These Ideas could very well be the beginning of some awesome Kickstarter campaig
 - Andrew Hyte
 - Jeffrey Angell
 - Joseph Hovik
+- Brady Kelley
