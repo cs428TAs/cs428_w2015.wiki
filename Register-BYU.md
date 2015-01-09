@@ -33,3 +33,4 @@ We've been working with the Registrar's office and OIT to get the system adopted
 * Dan Bunker
 * Joseph Hoehne  
 * Sean Muir
+* Joseph Lyon
