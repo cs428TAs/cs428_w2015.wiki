@@ -28,3 +28,4 @@ Ryan Palmer
 Chase Davies  
 Teancum Besendorfer  
 Taft Sandbakken
+Kevin Hinton
