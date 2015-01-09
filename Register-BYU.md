@@ -19,16 +19,15 @@ This semester we launched and had over 11,000 page views.
 We've been working with the Registrar's office and OIT to get the system adopted by the University. 
 
 # Work to be done
-Modify for mobile
-Show classes that meet graduation requirements
-Support multiple semesters
-Add links to Syllabus 
-4 year planning 
-Brainstorm and make the registration experience even better 
+* Modify for mobile
+* Show classes that meet graduation requirements
+* Support multiple semesters
+* Add links to Syllabus 
+* 4 year planning 
+* Brainstorm and make the registration experience even better 
 
 # People Interested
-
-
-Contact Keith Halterman - keithhalterman@gmail.com  
-Mario Garcia
-Andrew Hyte
+* Contact Keith Halterman - keithhalterman@gmail.com  
+* Mario Garcia
+* Andrew Hyte
+* Dan Bunker
