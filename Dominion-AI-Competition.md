@@ -26,3 +26,4 @@ This could be done in many languages and will be left up for the group to decide
 * Nathan Watterson
 * Schuyler Goodman
 * Colin Thompson
+* Mike Seeley
