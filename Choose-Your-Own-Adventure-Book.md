@@ -3,3 +3,6 @@ This would be a simple app that allows authors to collaborate on the creation of
 
 ### Skills
 Since it would logically make sense to host this type of app on the web it would be wise to use the language of the internet -JavaScript. It would be a very valuable experience to gain a handle on the web development skills that are highly sought by employers popular. So ideally the project would be written in one of the popular JavaScript Frameworks (AngularJs,ReactJs,ect).
+
+### Current Team
+Nicolas Pineda
