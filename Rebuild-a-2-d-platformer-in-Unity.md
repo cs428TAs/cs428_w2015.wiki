@@ -10,3 +10,5 @@ Ben Coffman
 Jeffrey Angell
 
 Chase Davies
+
+Schuyler Goodman
