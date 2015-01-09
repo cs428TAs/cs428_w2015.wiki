@@ -3,5 +3,3 @@ A major pain point for those in the scouting program (both leaders and the youth
 
 #Interested People
 Colby Clark  
-
-Seung-Hee, Yang
