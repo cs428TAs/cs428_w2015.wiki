@@ -18,3 +18,4 @@ The minimum viable product would be used in an eye doctor's office to handle inc
 - Joseph Hovik
 - Dan Bunker
 - Steven Billings
+- Joseph Hoehne
