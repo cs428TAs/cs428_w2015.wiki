@@ -25,7 +25,8 @@ There are tens of thousands, if not hundreds of thousands, of books in the publi
 - The Count of Monte Cristo
 - The Adventures of Huckleberry Finn
 - Little Women
-A more complete list can be found [here](http://www.goodreads.com/shelf/show/public-domain)
+
+A more complete list can be found [here](http://www.goodreads.com/shelf/show/public-domain).
 
 # Votes
 - Jeffrey Angell
