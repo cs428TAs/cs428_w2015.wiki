@@ -31,3 +31,4 @@ We've been working with the Registrar's office and OIT to get the system adopted
 * Mario Garcia
 * Andrew Hyte
 * Dan Bunker
+* Joseph Hoehne
