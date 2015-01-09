@@ -2,7 +2,7 @@ I propose we write a 3D game engine in Rust and verify that the engine is good f
 
 ## Why Not Just Do a New Game?
 
-Making a game requires a lot of creative decisions: game design, art, etc. I've seen disagreements about the direction of a game, cause progress to stall a lot, and slow down progress by a ton. The disagreements in a game engine project are less subjective and more technical, making it easier to resolve disagreements, or avoid them in the first place.
+Making a game requires a lot of creative decisions: game design, art, etc. I've seen disagreements about the direction of a game cause progress to slow down to a crawl or even a stand-still. The disagreements in a game engine project are less subjective and more technical, making it easier to resolve disagreements, or avoid them in the first place.
 
 Also notice the word art. 3D games require a ton of art and artists to make that art. I'm sure there are a lot more people interested in 3D games in this class than we have good artists (or even access to good artists). By making the proof of concept game be a reimplementation of an existing game we can use those existing assets: levels, 3d models, and textures, and not need any artists.
 
