@@ -16,8 +16,7 @@ Features
 * Link to RateMyProfessor
 * Elastic load balancing keeps the website lightning fast
  
-This semester we launched and had over 11,000 page views. 
-We've been working with the Registrar's office and OIT to get the system adopted by the University. 
+This semester we launched and had over 11,000 page views.  
 
 Built in AngularJS with a Java back-end
 
@@ -30,6 +29,7 @@ Currently hosted on AWS with elastic load balancing.
 * Support multiple semesters
 * Add links to Syllabus 
 * 4 year planning 
+* Create an go-viral / Adoption plan 
 * Brainstorm and make the registration experience even better 
 
 # People Interested
