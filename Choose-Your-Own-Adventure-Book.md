@@ -7,4 +7,5 @@ This project could change the book writing process and the whole book reading ex
 This tool would function best as a web app. This class is one of the few the offer the chance to gain experience with languages and frameworks that are highly marketable to employers. Therefore it would be ideal to build this web app in the preferred language of the internet - JavaScript(so tired of Java haha),and to take advantage of the opportunity that this class gives us to use project time to build familiarity with popular frameworks, in this case being JavaScript based ones such as AngularJs,ReactJs,ect. 
 
 ### Current Team
-Nicolas Pineda
+Nicolas Pineda  
+Teancum Besendorfer  
