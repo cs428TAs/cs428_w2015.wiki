@@ -8,3 +8,5 @@ Create a web app and associated phone app that allows local businesses to advert
 Cameron Lasky
 
 Josh Patrick
+
+George Nikolashin
