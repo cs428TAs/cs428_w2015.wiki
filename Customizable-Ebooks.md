@@ -31,3 +31,4 @@ A more complete list can be found [here](http://www.goodreads.com/shelf/show/pub
 # Votes
 - Jeffrey Angell
 - Andrew Hyte
+- Guy Werner
