@@ -5,5 +5,5 @@ Create an Android / iPhone app for Brandon Sanderson fans. This would send push 
 CJ Campbell  
 Teancum Besendorfer  
 Taft Sandbakken  
-Kevin Hinton
+Kevin Hinton  
 Reed Wilson
