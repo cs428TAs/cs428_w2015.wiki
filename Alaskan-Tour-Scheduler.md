@@ -17,3 +17,4 @@ This project will need people with server and back end skills to people who are 
 - Joseph Hoehne
 - Chris Brown
 - Alan Dayton
+- Guy Werner
