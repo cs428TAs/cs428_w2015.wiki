@@ -12,3 +12,4 @@ There would be room for creative work too, like building new levels, mechanics, 
 * Brady Kelley
 * Colin Thompson  
 * Jon Pimentel
+* Joe Eklund
