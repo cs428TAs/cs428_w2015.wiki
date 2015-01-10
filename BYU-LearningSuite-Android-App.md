@@ -30,3 +30,4 @@ Overall, I want the LearningSuite Android app to provide BYU students with a muc
 
 
 ### Interested People
+* Alan Dayton
