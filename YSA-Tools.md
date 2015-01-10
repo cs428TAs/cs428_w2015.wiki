@@ -10,3 +10,5 @@ Feature Ideas:
 
 # Interested in Participating
 Adam Johnson
+
+George Nikolashin
