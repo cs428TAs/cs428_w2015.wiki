@@ -20,3 +20,4 @@ The minimum viable product would be used in an eye doctor's office to handle inc
 - Steven Billings
 - Chris Brown
 - Eric Hatch
+- Kent Barker
