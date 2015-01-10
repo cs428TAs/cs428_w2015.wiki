@@ -14,3 +14,4 @@ These Ideas could very well be the beginning of some awesome Kickstarter campaig
 - Joseph Hovik
 - Brady Kelley
 - Nicolas Pineda
+- Joshua Grigg
