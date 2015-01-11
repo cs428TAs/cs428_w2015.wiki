@@ -44,3 +44,4 @@ Currently hosted on AWS with elastic load balancing.
 * Josh Patrick
 * Mike Murphy
 * Tanton Jeppson
+* Sydney Shen
