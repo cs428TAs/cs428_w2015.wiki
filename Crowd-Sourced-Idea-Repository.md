@@ -16,3 +16,4 @@ These Ideas could very well be the beginning of some awesome Kickstarter campaig
 - Nicolas Pineda
 - Joshua Grigg
 - Adam Johnson
+- Taylor Bell
