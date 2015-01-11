@@ -32,3 +32,4 @@ A more complete list can be found [here](http://www.goodreads.com/shelf/show/pub
 - Jeffrey Angell
 - Andrew Hyte
 - Guy Werner
+- Adam Nelson
