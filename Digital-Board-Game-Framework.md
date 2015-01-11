@@ -6,24 +6,15 @@ We'll build the framework and libraries to allow for games to be created and pla
 
 ## Interested People
 
-Brian Campbell
-
-Regan Ross
-
-David Wardell
-
-Aaron Alder
-
-Peter Anderson
-
-Jeffrey Angell
-
-Wyatt Hepler
-
-Cory Kirkland
-
-Ryan Baxter
-
-Adam Nelson
-
-Stephen McCuen
+* Brian Campbell
+* Regan Ross
+* David Wardell
+* Aaron Alder
+* Peter Anderson
+* Jeffrey Angell
+* Wyatt Hepler
+* Cory Kirkland
+* Ryan Baxter
+* Adam Nelson
+* Stephen McCuen
+* Trevor Oakes
