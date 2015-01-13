@@ -12,3 +12,4 @@ We'll build the framework and libraries to allow for games to be created and pla
 * Adam Nelson
 * Stephen McCuen
 * Trevor Oakes
+* Ryan Baxter
