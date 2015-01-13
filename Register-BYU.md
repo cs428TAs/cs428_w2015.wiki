@@ -39,9 +39,7 @@ Currently hosted on AWS with elastic load balancing.
 * Dan Bunker
 * Sean Muir
 * Joseph Lyon
-* Josh Patrick
 * Mike Murphy
-* Tanton Jeppson
 * Sydney Shen
 * Chris Belyeu
 * Joseph Hoehne
