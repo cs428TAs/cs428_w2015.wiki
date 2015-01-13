@@ -11,7 +11,6 @@ This project will need people with server and back end skills to people who are 
 - Darian Ramage
 - Brent Roberts
 - Seung-Hee, Yang
-- Joseph Hoehne
 - Alan Dayton
 - Guy Werner
 - Kent Barker
