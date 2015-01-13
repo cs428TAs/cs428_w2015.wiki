@@ -14,4 +14,3 @@ George nikolashin
 
 Skyler Mitchell
 
-Nicolas Pineda
