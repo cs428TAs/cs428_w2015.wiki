@@ -4,7 +4,7 @@ A major pain point for those in leadership positions in LDS Elders Quorums is be
 #Interested People  
 Seung-Hee, Yang
 
-Reed Wilson
+~~Reed Wilson~~
 
 Ryan Palmer
 
