@@ -33,7 +33,7 @@
 28. (6) [Register BYU](https://github.com/cs428TAs/cs428/wiki/Register-BYU)
 29. ~~(0) [Brandon Sanderson Superfan app (Mistborn llamas?)](https://github.com/cs428TAs/cs428/wiki/Brandon-Sanderson-Superfan-app-(Mistborn-llamas%3F))~~
 30. ~~(2) [Choose Your Own Adventure Books](https://github.com/cs428TAs/cs428/wiki/Choose-Your-Own-Adventure-Book)~~
-31. ~~(4) [Rebuild a 2-D platformer in Unity](https://github.com/cs428TAs/cs428/wiki/Rebuild-a-2-d-platformer-in-Unity)~~
+31. (5) [Rebuild a 2-D platformer in Unity](https://github.com/cs428TAs/cs428/wiki/Rebuild-a-2-d-platformer-in-Unity)
 32. ~~(4) [Customizable eBooks](https://github.com/cs428TAs/cs428/wiki/Customizable-eBooks)~~
 33. (8) [Ancestorcloud] (https://github.com/cs428TAs/cs428/wiki/Ancestorcloud)
 34. (8) [Devoir (Homework App)] (https://github.com/cs428TAs/cs428/wiki/Devoir-(Homeword-App))
