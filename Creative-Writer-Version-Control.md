@@ -11,7 +11,6 @@ Preferences: C# or Java
 - Darian Ramage
 - Mike Seeley
 - Ryan Palmer
-- Daniel Ricks
 - Steven Billings
 - Ryan Baxter
 - Chris Belyeu
