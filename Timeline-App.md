@@ -12,6 +12,5 @@ Trent Jones
 
 Russell Smith
 
-Dane Erickson
 
 Spencer Bench
