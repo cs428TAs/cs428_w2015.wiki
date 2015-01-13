@@ -11,7 +11,6 @@ We'll build the framework and libraries to allow for games to be created and pla
 * Peter Anderson
 * Jeffrey Angell
 * Cory Kirkland
-* Ryan Baxter
 * Adam Nelson
 * Stephen McCuen
 * Trevor Oakes
