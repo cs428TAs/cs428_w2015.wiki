@@ -12,10 +12,4 @@ I would like to do this project using Python for the server and the CLI and ncur
 
 ### Interested People
 
-* Colin Thompson
-
-* Schuyler Goodman
-
-* Joseph Lyon
-
 * Stephen McCuen
