@@ -11,8 +11,6 @@ Colter Anderson (Submitter)
 
 Adam Staples
 
-Joshua Grigg
-
 Adam Johnson
 
 Dane Erickson
