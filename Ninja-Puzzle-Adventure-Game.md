@@ -24,8 +24,7 @@ The game is written in Java, and uses OpenGL. Currently, it supports Xbox contro
 
 ### People interested  
 Jon Pimentel  
-Ryan Palmer  
-Chase Davies  
+Ryan Palmer    
 Teancum Besendorfer  
 Taft Sandbakken  
 Kevin Hinton    
