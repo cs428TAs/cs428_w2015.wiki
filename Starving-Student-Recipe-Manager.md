@@ -47,9 +47,9 @@ Joseph Cotton
   
 Sean Muir
 
-Michael Seeley
+Jeremy London
 
-Joshua Grigg
+Michael Seeley
 
 Cameron Lasky
 
