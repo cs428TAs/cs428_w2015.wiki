@@ -9,6 +9,6 @@ There would be room for creative work too, like building new levels, mechanics, 
 * Schuyler Goodman
 * Brady Kelley
 * Colin Thompson  
-* Jon Pimentel
+* ~~Jon Pimentel~~
 * Joe Eklund
 * ~~Trent Jones~~
