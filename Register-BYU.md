@@ -37,7 +37,7 @@ Currently hosted on AWS with elastic load balancing.
 * Contact Keith Halterman - keithhalterman@gmail.com  
 * Dan Bunker
 * Sean Muir
-* Mike Murphy
+* Mike Murphy  mike@murphy7.com
 * Sydney Shen
 * Joseph Hoehne
 * Chris Brown smartcab@gmail.com
