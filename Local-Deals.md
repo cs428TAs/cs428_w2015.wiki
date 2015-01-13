@@ -5,11 +5,10 @@ Have you ever moved to a new apartment and received loads of junk mail filled wi
 Create a web app and associated phone app that allows local businesses to advertise similar deals to the ones they are sending out in the mail.  This could help business save money in advertising and allow users an easier system for looking up local deals.  Three key components that we will need as of now are a web portal for businesses to upload coupons, a web portal for consumers to view and redeem coupons and a mobile app to make the process of coupon search and redemption easy for the consumers.
 
 # Interested People
-Cameron Lasky
+CameronLasky
 
 Josh Patrick
 
-George Nikolashin
 
 Tanton Jeppson
 
