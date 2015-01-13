@@ -14,7 +14,6 @@ This project will need people with server and back end skills to people who are 
 - Andrew Hyte
 - Seung-Hee, Yang
 - Joseph Hoehne
-- Chris Brown
 - Alan Dayton
 - Guy Werner
 - Kent Barker
