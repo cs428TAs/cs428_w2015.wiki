@@ -16,6 +16,4 @@ Guy Werner
 
 Aaron Alder
 
-Skyler Mitchell
-
 Adam Christiansen
