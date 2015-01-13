@@ -6,7 +6,6 @@ Preferences: C# or Java
 
 # People Interested
 - Trent Jones
-- Darian Ramage
 - Ryan Palmer
 - Steven Billings
 - Ryan Baxter
