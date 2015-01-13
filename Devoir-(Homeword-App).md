@@ -2,4 +2,4 @@
 - Candice
 - Alan Dayton
 - Skyler Mitchell
-Brent
+- Brent
