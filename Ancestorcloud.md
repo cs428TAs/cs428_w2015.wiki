@@ -19,8 +19,7 @@ Development on Ancestorcloud's Marketplace began in December. In it, genealogy e
 This is real. Ancestorcloud is real investor backed startup building software that will be used by significant numbers of real people, rather than an arbitrary project for college credit. It will provide exposure the Utah's thriving startup scene as well web technology that plagues the industry but is not formally taught at BYU. The tech is built using bleeding edge web technology and practices. It will solve problems related to real-time data, persistent data, legacy browsers, payment processing, file uploads, search, web performance, first class UI/UX, restful services, modular/scalable architecture, social networking, etc. 
 
 # People
- 
-  Mikey Murphy
-  Brady Kelley
-David Wardell
-Joshua Grigg
+- Mikey Murphy
+- Brady Kelley
+- David Wardell
+- Joshua Grigg
