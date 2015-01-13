@@ -42,3 +42,4 @@ Currently hosted on AWS with elastic load balancing.
 * Mike Murphy
 * Sydney Shen
 * Joseph Hoehne
+* Chris Brown
