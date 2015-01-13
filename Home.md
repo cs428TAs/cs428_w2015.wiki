@@ -7,6 +7,7 @@
 7. (8) [Digital Board Game Framework](https://github.com/cs428TAs/cs428/wiki/Digital-Board-Game-Framework)
 10. (9) [Realistic Survival Game in Unity (Game-Engine)](https://github.com/cs428TAs/cs428/wiki/Realistic-Survival-Game-in-Unity-(Game-Engine))
 11. (5) [Ninja Puzzle/Adventure Game](https://github.com/cs428TAs/cs428/wiki/Ninja-Puzzle-Adventure-Game)
+18. (7) [Bitcoin Exchange](https://github.com/cs428TAs/cs428/wiki/Bitcoin-Exchange)
 20. (7) [Prescription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
 23. (6) [Crowd Sourced Idea Repository](https://github.com/cs428TAs/cs428/wiki/Crowd-Sourced-Idea-Repository)
 27. (6) [Alaskan Tour Tracker](https://github.com/cs428TAs/cs428/wiki/Alaskan-Tour-Scheduler)
@@ -17,7 +18,6 @@
 
 
 1. ~~(2) [Genealogy Assistant](https://github.com/cs428TAs/cs428/wiki/Geneology-Assistant)~~
-
 3. ~~() [HomeTeachingTracker](https://github.com/cs428TAs/cs428/wiki/HomeTeachingTracker)~~
 4. ~~(1) [ScoutingTracker (or Young Women's Personal Progress Tracker)](https://github.com/cs428TAs/cs428/wiki/ScoutingTracker-(or-Young-Women's-Personal-Progress-Tracker))~~
 5. ~~(0) [GitTracker](https://github.com/cs428TAs/cs428/wiki/GitTracker)~~
@@ -30,7 +30,6 @@
 15. ~~(4) [PhotoHunt: A Social Photo Scavenger Hunt Game](https://github.com/cs428TAs/cs428/wiki/PhotoHunt:--A-Social-Photo-Scavenger-Hunt-Game)~~
 16. ~~(1) [Configurable Card Game](https://github.com/cs428TAs/cs428/wiki/Configurable-Card-Game)~~
 17. ~~(4) [Timeline App](https://github.com/cs428TAs/cs428/wiki/Timeline-App)~~
-18. (7) [Bitcoin Exchange](https://github.com/cs428TAs/cs428/wiki/Bitcoin-Exchange)
 19. ~~(3) [Who Dat? (An app to remember all the people you meet)](https://github.com/cs428TAs/cs428/wiki/Who-dat%3F-(An-app-to-remember-all-the-people-you-meet))~~
 21. ~~(8)[Social Gospel Study App](https://github.com/cs428TAs/cs428/wiki/Social-Gospel-Study-App)~~
 22. ~~(3) [YSA Tools](https://github.com/cs428TAs/cs428/wiki/YSA-Tools)~~
