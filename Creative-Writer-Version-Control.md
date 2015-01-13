@@ -5,7 +5,7 @@ Keeping track of changes why working on a creative piece can be difficult, espec
 Preferences: C# or Java
 
 # People Interested
-- Kevin MacMaster
+- Trent Jones
 - Darian Ramage
 - Ryan Palmer
 - Steven Billings
