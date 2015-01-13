@@ -8,7 +8,6 @@ This project will need people with server and back end skills to people who are 
 - Russell Smith
 - Trent Jones
 - Peter Anderson
-- Brent Roberts
 - Seung-Hee, Yang
 - Guy Werner
 - Kent Barker
