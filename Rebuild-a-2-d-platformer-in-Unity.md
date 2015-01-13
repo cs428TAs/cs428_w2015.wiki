@@ -14,3 +14,4 @@ There would be room for creative work too, like building new levels, mechanics, 
 * Jon Pimentel
 * Joe Eklund
 * Bill McGreaham
+* Trent Jones
