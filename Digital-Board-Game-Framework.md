@@ -10,7 +10,6 @@ We'll build the framework and libraries to allow for games to be created and pla
 * Aaron Alder
 * Peter Anderson
 * Jeffrey Angell
-* Wyatt Hepler
 * Cory Kirkland
 * Ryan Baxter
 * Adam Nelson
