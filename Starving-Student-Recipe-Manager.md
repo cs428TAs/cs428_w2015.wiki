@@ -42,6 +42,3 @@ Most current recipe manager apps query big internet sites for their recipes, and
 Note: It would still be necessary for the app to have a local database of recipes that the user chooses to store.
 
 ### Interested People
-
-Joseph Cotton
-
