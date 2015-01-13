@@ -1,2 +1,3 @@
 ##Interested People
-Candice
+- Candice
+- Alan Dayton
