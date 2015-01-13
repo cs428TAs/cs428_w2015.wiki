@@ -3,8 +3,6 @@
 ## Final Projects (list final projects here as links to project wiki)
 
 ## Kickstarter Projects
-**Project will continue**
-~~Project will be cut~~
 1. (2) [Genealogy Assistant](https://github.com/cs428TAs/cs428/wiki/Geneology-Assistant)
 2. (14) [BudgetTracker](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
 3. (7) [HomeTeachingTracker](https://github.com/cs428TAs/cs428/wiki/HomeTeachingTracker)
@@ -39,3 +37,5 @@
 32. (4) [Customizable eBooks](https://github.com/cs428TAs/cs428/wiki/Customizable-eBooks)
 33. (3?) [Ancestorcloud] (https://github.com/cs428TAs/cs428/wiki/Ancestorcloud)
 34. (0) [Create Your Own Adventure Book Writing App](https://github.com/cs428TAs/cs428/wiki/Create-Your-Own-Adventure-Book-Writing-App)
+**Project will continue**
+~~Project will be cut~~
