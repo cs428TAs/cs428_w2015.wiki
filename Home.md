@@ -23,7 +23,7 @@
 18. (10) [Bitcoin Exchange](https://github.com/cs428TAs/cs428/wiki/Bitcoin-Exchange)
 19. (5) [Who Dat? (An app to remember all the people you meet)](https://github.com/cs428TAs/cs428/wiki/Who-dat%3F-(An-app-to-remember-all-the-people-you-meet))
 20. (15) [Prescription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
-21. (8) [Social Gospel Study App](https://github.com/cs428TAs/cs428/wiki/Social-Gospel-Study-App)
+21. ~~(8)[Social Gospel Study App](https://github.com/cs428TAs/cs428/wiki/Social-Gospel-Study-App)~~
 22. ~~(3) [YSA Tools](https://github.com/cs428TAs/cs428/wiki/YSA-Tools)~~
 23. (10) [Crowd Sourced Idea Repository](https://github.com/cs428TAs/cs428/wiki/Crowd-Sourced-Idea-Repository)
 24. (9) [Dominion AI Competition](https://github.com/cs428TAs/cs428/wiki/Dominion-AI-Competition)
