@@ -21,6 +21,6 @@ Jake Parkinson
 
 Joseph Lyon
 
-Eric Hatch
+~~Eric Hatch~~
 
 Stephen McCuen
