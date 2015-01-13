@@ -12,6 +12,7 @@ These Ideas could very well be the beginning of some awesome Kickstarter campaig
 - Andrew Hyte
 - Joseph Hovik
 - Nicolas Pineda
+- Mike Seeley
 - Taylor Bell
 - Adam Christiansen
 - Adam Johnson
