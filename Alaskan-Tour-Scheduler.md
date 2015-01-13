@@ -13,3 +13,4 @@ This project will need people with server and back end skills to people who are 
 - Kent Barker
 - ~~Alan Dayton~~
 - Cameron Lasky
+- Ryan Baxter
