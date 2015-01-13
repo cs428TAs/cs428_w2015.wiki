@@ -7,10 +7,6 @@ Create a web app and associated phone app that allows local businesses to advert
 # Interested People
 CameronLasky
 
-Josh Patrick
-
-
-Tanton Jeppson
 
 Skyler Mitchell
 
