@@ -19,7 +19,7 @@ Jeremy London Ldstrumpet@gmail.com
 
 Colter Anderson
 
-Wyatt Hepler
+Wyatt Hepler (wyatt.hepler@gmail.com)
 
 Bill McGreaham
 
