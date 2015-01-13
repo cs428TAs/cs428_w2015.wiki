@@ -28,7 +28,6 @@ Ryan Palmer
 Chase Davies  
 Teancum Besendorfer  
 Taft Sandbakken  
-Kevin Hinton  
-Joe Eklund  
+Kevin Hinton    
 Kent Barker  
 Sydney Shen
