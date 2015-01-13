@@ -8,6 +8,5 @@ Seung-Hee, Yang
 
 Cory Kirkland
 
-George Nikolashin
 
 Mike Murphy
