@@ -16,8 +16,6 @@ I would like to do this project using Python for the server and the CLI and ncur
 
 * Schuyler Goodman
 
-* Jon Pimentel
-
 * Joseph Lyon
 
 * Stephen McCuen
