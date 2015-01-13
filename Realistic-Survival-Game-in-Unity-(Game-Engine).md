@@ -15,7 +15,7 @@ Nathan Watterson
 
 Chase Davies
 
-Jeremy London
+Jeremy London Ldstrumpet@gmail.com
 
 Colter Anderson
 
