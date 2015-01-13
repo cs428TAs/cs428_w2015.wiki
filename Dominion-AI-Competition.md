@@ -20,5 +20,4 @@ This could be done in many languages and will be left up for the group to decide
 # Interested People
 
 * Chris Brown
-* Jeremy London
 * Mike Seeley
