@@ -16,7 +16,7 @@ Cameron Hartmann
 
 Nick Martin
 
-Christopher Almquist
+~~Christopher Almquist~~
 
 Jake Parkinson
 
