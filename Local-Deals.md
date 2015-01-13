@@ -7,6 +7,8 @@ Create a web app and associated phone app that allows local businesses to advert
 # Interested People
 CameronLasky
 
+George nikolashin
+
 
 Skyler Mitchell
 
