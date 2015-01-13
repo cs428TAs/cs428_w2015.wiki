@@ -13,7 +13,6 @@ The minimum viable product would be used in an eye doctor's office to handle inc
 - Cameron Hartmann
 - Colter Anderson
 - Darian Ramage
-- Brent Roberts
 - Dan Bunker
 - Steven Billings
 - Eric Hatch
