@@ -27,5 +27,4 @@ Jon Pimentel
 Ryan Palmer    
 Teancum Besendorfer  
 Taft Sandbakken  
-Kevin Hinton    
-Kent Barker  
+Kevin Hinton 
