@@ -4,5 +4,3 @@ A major pain point for those in leadership positions in LDS Elders Quorums is be
 #Interested People  
 
 ~~Reed Wilson~~
-
-Cory Kirkland
