@@ -7,10 +7,10 @@ There would be room for creative work too, like building new levels, mechanics, 
 
 * Ben Coffman
 * Jeffrey Angell
-* Chase Davies
 * Schuyler Goodman
 * Brady Kelley
 * Colin Thompson  
+* Jon Pimentel
 * Joe Eklund
 * Bill McGreaham
 * Trent Jones
