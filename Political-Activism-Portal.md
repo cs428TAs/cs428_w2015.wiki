@@ -5,8 +5,6 @@ Many people want to, but are faced with one simple question, "How do I get invol
 We're going to build a website where people involved in politics can post about their activities so that others can participate. I'm thinking something like a reddit for political activities, but this is more a problem to solve than a system to build at this point.
 
 ### Interested people
-Brian Campbell 
-
 Seung-Hee, Yang 
 
 Jake Parkinson
