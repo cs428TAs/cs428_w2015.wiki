@@ -8,5 +8,3 @@ We're going to build a website where people involved in politics can post about 
 Seung-Hee, Yang 
 
 Jake Parkinson
-
-Cameron Lasky
