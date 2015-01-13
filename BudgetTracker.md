@@ -6,6 +6,8 @@ Colby Clark
 
 Josh Patrick
 
+George Nikolashin
+
 Tanton Jeppson
 
 Cameron Hartmann
@@ -15,6 +17,8 @@ Nick Martin
 ~~Christopher Almquist~~
 
 Jake Parkinson
+
+Joseph Lyon
 
 ~~Eric Hatch~~
 
