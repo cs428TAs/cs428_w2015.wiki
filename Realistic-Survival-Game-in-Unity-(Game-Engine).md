@@ -13,7 +13,7 @@ Kevin MacMaster (macmaster.kevin@gmail.com)
 
 Nathan Watterson
 
-Chase Davies
+Chase Davies (chase.p.davies@gmail.com)
 
 Jeremy London Ldstrumpet@gmail.com
 
