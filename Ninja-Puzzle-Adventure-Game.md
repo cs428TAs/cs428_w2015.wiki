@@ -29,4 +29,3 @@ Teancum Besendorfer
 Taft Sandbakken  
 Kevin Hinton    
 Kent Barker  
-Sydney Shen
