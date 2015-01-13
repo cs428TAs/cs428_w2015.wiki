@@ -31,7 +31,7 @@
 26. (7) [Local Deals](https://github.com/cs428TAs/cs428/wiki/Local-Deals)
 27. (15) [Alaskan Tour Tracker](https://github.com/cs428TAs/cs428/wiki/Alaskan-Tour-Scheduler)
 28. (11) [Register BYU](https://github.com/cs428TAs/cs428/wiki/Register-BYU)
-29. (0) [Brandon Sanderson Superfan app (Mistborn llamas?)](https://github.com/cs428TAs/cs428/wiki/Brandon-Sanderson-Superfan-app-(Mistborn-llamas%3F))
+29. ~~(0) [Brandon Sanderson Superfan app (Mistborn llamas?)](https://github.com/cs428TAs/cs428/wiki/Brandon-Sanderson-Superfan-app-(Mistborn-llamas%3F))~~
 30. (8) [Choose Your Own Adventure Books](https://github.com/cs428TAs/cs428/wiki/Choose-Your-Own-Adventure-Book)
 31. (9) [Rebuild a 2-D platformer in Unity](https://github.com/cs428TAs/cs428/wiki/Rebuild-a-2-d-platformer-in-Unity)
 32. ~~(4) [Customizable eBooks](https://github.com/cs428TAs/cs428/wiki/Customizable-eBooks)~~
