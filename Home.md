@@ -3,18 +3,18 @@
 ## Final Projects (list final projects here as links to project wiki)
 
 ## Kickstarter Projects
-2. (8) [BudgetTracker](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
-7. (8) [Digital Board Game Framework](https://github.com/cs428TAs/cs428/wiki/Digital-Board-Game-Framework)
+2. (10) [BudgetTracker](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
+7. (5) [Digital Board Game Framework](https://github.com/cs428TAs/cs428/wiki/Digital-Board-Game-Framework)
 10. (9) [Realistic Survival Game in Unity (Game-Engine)](https://github.com/cs428TAs/cs428/wiki/Realistic-Survival-Game-in-Unity-(Game-Engine))
 11. (5) [Ninja Puzzle/Adventure Game](https://github.com/cs428TAs/cs428/wiki/Ninja-Puzzle-Adventure-Game)
 18. (7) [Bitcoin Exchange](https://github.com/cs428TAs/cs428/wiki/Bitcoin-Exchange)
 20. (7) [Prescription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
-23. (6) [Crowd Sourced Idea Repository](https://github.com/cs428TAs/cs428/wiki/Crowd-Sourced-Idea-Repository)
-27. (6) [Alaskan Tour Tracker](https://github.com/cs428TAs/cs428/wiki/Alaskan-Tour-Scheduler)
+23. (8) [Crowd Sourced Idea Repository](https://github.com/cs428TAs/cs428/wiki/Crowd-Sourced-Idea-Repository)
+27. (7) [Alaskan Tour Tracker](https://github.com/cs428TAs/cs428/wiki/Alaskan-Tour-Scheduler)
 28. (6) [Register BYU](https://github.com/cs428TAs/cs428/wiki/Register-BYU)
-31. (5) [Rebuild a 2-D platformer in Unity](https://github.com/cs428TAs/cs428/wiki/Rebuild-a-2-d-platformer-in-Unity)
-33. (8) [Ancestorcloud] (https://github.com/cs428TAs/cs428/wiki/Ancestorcloud)
-34. (8) [Devoir (Homework App)] (https://github.com/cs428TAs/cs428/wiki/Devoir-(Homeword-App))
+31. (6) [Rebuild a 2-D platformer in Unity](https://github.com/cs428TAs/cs428/wiki/Rebuild-a-2-d-platformer-in-Unity)
+33. (3/7) [Ancestorcloud] (https://github.com/cs428TAs/cs428/wiki/Ancestorcloud)
+34. (7) [Devoir (Homework App)] (https://github.com/cs428TAs/cs428/wiki/Devoir-(Homeword-App))
 
 
 1. ~~(2) [Genealogy Assistant](https://github.com/cs428TAs/cs428/wiki/Geneology-Assistant)~~
