@@ -28,8 +28,6 @@ An Android / iPhone application, potentially with a web interface, all connected
 ## Potential Team Members
 ~~CJ Campbell~~
 
-Garrett Thornburg
-
 Jake Parkinson
 
 Adam Staples
