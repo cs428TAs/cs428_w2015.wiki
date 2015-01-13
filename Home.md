@@ -36,7 +36,7 @@
 31. (9) [Rebuild a 2-D platformer in Unity](https://github.com/cs428TAs/cs428/wiki/Rebuild-a-2-d-platformer-in-Unity)
 32. (4) [Customizable eBooks](https://github.com/cs428TAs/cs428/wiki/Customizable-eBooks)
 33. (3?) [Ancestorcloud] (https://github.com/cs428TAs/cs428/wiki/Ancestorcloud)
-34. (0) [Create Your Own Adventure Book Writing App](https://github.com/cs428TAs/cs428/wiki/Create-Your-Own-Adventure-Book-Writing-App)
+
 
 **Project will continue**
 
