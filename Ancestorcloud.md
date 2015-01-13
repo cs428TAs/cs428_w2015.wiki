@@ -23,5 +23,4 @@ This is real. Ancestorcloud is real investor backed startup building software th
   Mikey Murphy
   Brady Kelley
 David Wardell
-Skyler Mitchell
 Joshua Grigg
