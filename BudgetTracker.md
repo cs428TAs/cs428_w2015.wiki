@@ -4,7 +4,6 @@ This program would provide a web-based budgeting app following the â€œenvelopeâ€
 #Interested People
 Colby Clark  
 
-Sean Muir  
 
 Adam Christiansen
 
