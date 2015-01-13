@@ -12,7 +12,3 @@ Simple 2D side scroller game involving a Boat (the player) and Submarines. The P
 A lot of this code has already been written. I would love to refine it with proper coding principles learned in 340. There are no pre-existing test cases.
 
 Would Like to Keep the Team Small.
-
-Nathan Watterson
-
-Daniel Ricks
