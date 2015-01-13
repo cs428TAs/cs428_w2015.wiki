@@ -8,8 +8,8 @@ Scripts in C# or JavaScript (option to use both)
 
 2D/3D game: 2D will have more focus on playable content while 3D will be lots of model building
 
-# Interested People
-Kevin MacMaster
+# Interested People (please put your email if you are staying)
+Kevin MacMaster (macmaster.kevin@gmail.com)
 
 Joseph Hoehne
 
