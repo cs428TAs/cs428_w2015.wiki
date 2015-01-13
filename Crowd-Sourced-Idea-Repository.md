@@ -18,3 +18,4 @@ These Ideas could very well be the beginning of some awesome Kickstarter campaig
 - Adam Johnson
 - Taylor Bell
 - Skyler Mitchell
+- Adam Christiansen
