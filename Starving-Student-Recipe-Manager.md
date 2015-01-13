@@ -44,8 +44,6 @@ Note: It would still be necessary for the app to have a local database of recipe
 ### Interested People
 
 Joseph Cotton
-
-Trent Jones
   
 Sean Muir
 
