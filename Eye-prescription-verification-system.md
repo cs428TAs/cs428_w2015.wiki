@@ -13,5 +13,6 @@ The minimum viable product would be used in an eye doctor's office to handle inc
 - Darian Ramage
 - Steven Billings
 - Joseph Cotton
-
+- Regan Ross
+- Aaron Alder
 ~~Eric Hatch~~
