@@ -11,5 +11,4 @@ I want to create an app that can help you remember people's names.
 
 ## Sign Up
 - Adam Christiansen
-- Mario Garcia
 - Taylor Bell
