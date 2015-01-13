@@ -8,7 +8,6 @@ The minimum viable product would be used in an eye doctor's office to handle inc
 
 ## Potential Team Members
 - CJ Campbell
-- Regan Ross
 - Nick Martin
 - Cameron Hartmann
 - Colter Anderson
