@@ -7,6 +7,3 @@ Seung-Hee, Yang
 ~~Reed Wilson~~
 
 Cory Kirkland
-
-
-Mike Murphy
