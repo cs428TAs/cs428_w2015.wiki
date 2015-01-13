@@ -8,7 +8,6 @@ Preferences: C# or Java
 - Kevin MacMaster
 - Trent Jones
 - Darian Ramage
-- Mike Seeley
 - Ryan Palmer
 - Steven Billings
 - Ryan Baxter
