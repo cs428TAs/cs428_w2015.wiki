@@ -6,6 +6,7 @@ This service will potentially take advantage of technologies such as Interactive
 ## MVP
 The minimum viable product would be used in an eye doctor's office to handle incoming prescription requests via fax and/or phone, and compile a daily prescription request list for the doctor to review and respond to.
 
+
 ## Potential Team Members
 - CJ Campbell
 - Nick Martin
