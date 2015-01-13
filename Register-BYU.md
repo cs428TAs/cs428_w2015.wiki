@@ -36,7 +36,6 @@ Currently hosted on AWS with elastic load balancing.
 # People Interested
 * Contact Keith Halterman - keithhalterman@gmail.com  
 * Mario Garcia
-* Andrew Hyte
 * Dan Bunker
 * Sean Muir
 * Joseph Lyon
