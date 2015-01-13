@@ -20,6 +20,4 @@ I would like to do this project using Python for the server and the CLI and ncur
 
 * Joseph Lyon
 
-* Ryan Baxter
-
 * Stephen McCuen
