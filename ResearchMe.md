@@ -15,7 +15,6 @@ It would not transmit any of the user's data over the internet; it would use loc
 The audience is a very specific user group (those that have purchased the 23andMe genetics testing kit), but the need exists. I have my own raw data, but I haven't been able to research much about it because of this need.
 
 ## Interest
-* Dan Bunker
 * Regan Ross
 * Joseph Hoehne
 * Spencer Bench
