@@ -16,8 +16,6 @@ Nick Martin
 
 Jake Parkinson
 
-Joseph Lyon
-
 ~~Eric Hatch~~
 
 Stephen McCuen
