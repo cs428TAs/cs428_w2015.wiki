@@ -8,8 +8,6 @@ Sean Muir
 
 Adam Christiansen
 
-Adam Staples
-
 Josh Patrick
 
 Tanton Jeppson
