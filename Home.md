@@ -5,7 +5,7 @@
 ## Kickstarter Projects
 1. ~~(2) [Genealogy Assistant](https://github.com/cs428TAs/cs428/wiki/Geneology-Assistant)~~
 2. (14) [BudgetTracker](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
-3. (7) [HomeTeachingTracker](https://github.com/cs428TAs/cs428/wiki/HomeTeachingTracker)
+3. (6) [HomeTeachingTracker](https://github.com/cs428TAs/cs428/wiki/HomeTeachingTracker)
 4. ~~(1) [ScoutingTracker (or Young Women's Personal Progress Tracker)](https://github.com/cs428TAs/cs428/wiki/ScoutingTracker-(or-Young-Women's-Personal-Progress-Tracker))~~
 5. ~~(0) [GitTracker](https://github.com/cs428TAs/cs428/wiki/GitTracker)~~
 6. (5) [Political Activism Portal](https://github.com/cs428TAs/cs428/wiki/Political-Activism-Portal)
