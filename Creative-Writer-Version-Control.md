@@ -14,3 +14,4 @@ Preferences: C# or Java
 - Steven Billings
 - Ryan Baxter
 - Chris Belyeu
+- Alan Dayton
