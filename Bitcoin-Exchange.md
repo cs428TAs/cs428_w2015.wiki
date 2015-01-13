@@ -23,7 +23,6 @@ I would really like to use a language with a bit more _kick_. I would like to us
 - Garrett Thornburg
 - Mario Garcia
 - Christopher Almquist
-- Brian Campbell
 - Reed Wilson
 - Spencer Bench
 - Trevor Oakes
