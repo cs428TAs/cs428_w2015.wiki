@@ -32,7 +32,7 @@ Jake Parkinson
 
 Adam Staples
 
-Brady Kelley
+~~Brady Kelley~~
 
 Cory Kirkland
 
