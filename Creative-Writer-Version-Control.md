@@ -6,7 +6,6 @@ Preferences: C# or Java
 
 # People Interested
 - Kevin MacMaster
-- Trent Jones
 - Darian Ramage
 - Ryan Palmer
 - Steven Billings
