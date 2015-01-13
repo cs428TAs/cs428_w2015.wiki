@@ -15,5 +15,3 @@ George nikolashin
 Skyler Mitchell
 
 Nicolas Pineda
-
-Adam Christiansen
