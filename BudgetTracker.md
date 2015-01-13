@@ -4,9 +4,6 @@ This program would provide a web-based budgeting app following the â€œenvelopeâ€
 #Interested People
 Colby Clark  
 
-
-Adam Christiansen
-
 Josh Patrick
 
 Tanton Jeppson
