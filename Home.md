@@ -3,7 +3,7 @@
 ## Final Projects (list final projects here as links to project wiki)
 
 ## Kickstarter Projects
-2. (10) [BudgetTracker](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
+2. (10) [BudgetTracker](https://github.com/ccmachone/BudgetTracker/wiki)
 7. (5) [Digital Board Game Framework](https://github.com/cs428TAs/cs428/wiki/Digital-Board-Game-Framework)
 10. (9) [Realistic Survival Game in Unity (Game-Engine)](https://github.com/cs428TAs/cs428/wiki/Realistic-Survival-Game-in-Unity-(Game-Engine))
 11. (5) [Ninja Puzzle/Adventure Game](https://github.com/cs428TAs/cs428/wiki/Ninja-Puzzle-Adventure-Game)
