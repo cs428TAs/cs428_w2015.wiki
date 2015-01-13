@@ -7,7 +7,6 @@ We'll build the framework and libraries to allow for games to be created and pla
 ## Interested People
 
 * Brian Campbell
-* Aaron Alder
 * Peter Anderson
 * Jeffrey Angell
 * Adam Nelson
