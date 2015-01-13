@@ -6,6 +6,6 @@ Preferences: C# or Java
 
 # People Interested
 - Ryan Palmer
+- Steven Billings
 - Ryan Baxter
-- Chris Belyeu
 - Alan Dayton
