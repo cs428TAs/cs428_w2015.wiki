@@ -9,8 +9,6 @@ Additional Ideas:
 
 Colter Anderson (Submitter)
 
-Adam Christiansen
-
 Adam Staples
 
 Joshua Grigg
