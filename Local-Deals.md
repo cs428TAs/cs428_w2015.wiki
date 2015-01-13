@@ -12,5 +12,3 @@ Mike Seeley
 George nikolashin
 
 
-Skyler Mitchell
-
