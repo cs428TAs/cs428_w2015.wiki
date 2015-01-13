@@ -7,7 +7,6 @@ This project will need people with server and back end skills to people who are 
 ##People Interested:
 - Russell Smith
 - Trent Jones
-- Cameron Hartmann
 - Peter Anderson
 - Darian Ramage
 - Brent Roberts
