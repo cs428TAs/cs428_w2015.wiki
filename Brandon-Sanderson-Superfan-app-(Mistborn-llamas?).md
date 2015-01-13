@@ -3,7 +3,4 @@ Create an Android / iPhone app for Brandon Sanderson fans. This would send push 
 
 # Potential Team Members
 ~~CJ Campbell~~  
-Teancum Besendorfer  
-Taft Sandbakken  
-Kevin Hinton  
 ~~Reed Wilson~~
