@@ -21,7 +21,6 @@ I would really like to use a language with a bit more _kick_. I would like to us
 ## Sign Up
 
 - Garrett Thornburg
-- David Wardell
 - Mario Garcia
 - Christopher Almquist
 - Brian Campbell
