@@ -5,3 +5,4 @@
 - Brent
 - Adam Christiansen
 - Nicolas Pineda
+- Brady Kelley
