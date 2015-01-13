@@ -26,7 +26,7 @@ Finding what to study in church literature can be an ambiguous or overwhelming. 
 An Android / iPhone application, potentially with a web interface, all connected through the cloud. Because the feature list above only scratches the surface of the kinds of things that could be done in this app, the individual features to implement should be determined by the team.
 
 ## Potential Team Members
-CJ Campbell
+~~CJ Campbell~~
 
 Garrett Thornburg
 
