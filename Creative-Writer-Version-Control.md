@@ -5,7 +5,6 @@ Keeping track of changes why working on a creative piece can be difficult, espec
 Preferences: C# or Java
 
 # People Interested
-- Trent Jones
 - Ryan Palmer
 - Steven Billings
 - Ryan Baxter
