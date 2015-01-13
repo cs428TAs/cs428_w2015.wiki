@@ -17,7 +17,6 @@ The audience is a very specific user group (those that have purchased the 23andM
 ## Interest
 * Dan Bunker
 * Regan Ross
-* Garrett Thornburg
 * Joseph Hoehne
 * Spencer Bench
 * Joseph Cotton
