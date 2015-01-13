@@ -41,5 +41,4 @@ Currently hosted on AWS with elastic load balancing.
 * Joseph Lyon
 * Mike Murphy
 * Sydney Shen
-* Chris Belyeu
 * Joseph Hoehne
