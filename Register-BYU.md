@@ -37,7 +37,6 @@ Currently hosted on AWS with elastic load balancing.
 * Contact Keith Halterman - keithhalterman@gmail.com  
 * Dan Bunker
 * Sean Muir
-* Joseph Lyon
 * Mike Murphy
 * Sydney Shen
 * Joseph Hoehne
