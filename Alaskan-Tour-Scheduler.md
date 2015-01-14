@@ -8,9 +8,7 @@ This project will need people with server and back end skills to people who are 
 - Russell Smith
 - Trent Jones
 - Peter Anderson
-- ~~Seung-Hee, Yang~~
 - Guy Werner gwerner.byu@gmail.com
 - Kent Barker
-- ~~Alan Dayton~~
 - Cameron Lasky
 - Ryan Baxter
