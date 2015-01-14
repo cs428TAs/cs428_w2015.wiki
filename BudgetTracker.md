@@ -18,7 +18,7 @@ Nick Martin
 
 Jake Parkinson
 
-Joseph Lyon
+~~Joseph Lyon~~
 
 ~~Eric Hatch~~
 
