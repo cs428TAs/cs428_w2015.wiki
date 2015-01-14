@@ -1,7 +1,8 @@
 # Welcome to the CS-428 wiki!
 ## We will use this wiki to host the Kickstarter. After the projects have either been funded or dropped, this site will hold the links to each project's Github page.
 ## Final Projects (list final projects here as links to project wiki)
-* [Rebuild a 2-D platformer in Unity](https://github.com/colindt/unity-platformer/wiki)
+* [Rebuild a 2-D platformer in Unity](https://github.com/colindt/unity-platformer/wiki)  
+* [Scroll Thief (Ninja Puzzle/Adventure Game)](https://github.com/MouaYing/ScrollThief/wiki)
 
 ## Kickstarter Projects
 2. (10) [BudgetTracker](https://github.com/ccmachone/BudgetTracker/wiki)
