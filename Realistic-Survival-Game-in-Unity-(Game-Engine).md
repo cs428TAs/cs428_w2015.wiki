@@ -11,7 +11,7 @@ Scripts in C# or JavaScript (option to use both)
 # Interested People (please put your email if you are staying)
 Kevin MacMaster (macmaster.kevin@gmail.com)
 
-Nathan Watterson
+Nathan Watterson (nwatterson@gmail.com)
 
 Chase Davies (chase.p.davies@gmail.com)
 
