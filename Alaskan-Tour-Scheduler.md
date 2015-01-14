@@ -11,4 +11,4 @@ This project will need people with server and back end skills to people who are 
 - Guy Werner gwerner.byu@gmail.com
 - Kent Barker
 - Cameron Lasky
-- Ryan Baxter
+- Ryan Baxter endersgame999@gmail.com
