@@ -1,7 +1,7 @@
 ##Interested people
 
 - Candice
-- Alan Dayton
+- Alan Dayton (Email: alan.dayton.1@gmail.com; Github: adayton1)
 - Skyler Mitchell
 - Brent
 - Brady Kelley
