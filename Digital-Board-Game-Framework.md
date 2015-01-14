@@ -7,7 +7,7 @@ We'll build the framework and libraries to allow for games to be created and pla
 ## Interested People
 
 * Brian Campbell
-* Peter Anderson
+* ~~Peter Anderson~~
 * Stephen McCuen
-* Trevor Oakes
+* ~~Trevor Oakes~~
 * Cory Kirkland
