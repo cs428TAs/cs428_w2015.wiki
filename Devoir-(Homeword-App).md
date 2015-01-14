@@ -7,3 +7,4 @@
 - Brady Kelley (Email: bradyjkelley at gmail; Github: vnom2112)
 - Adam Nelson
 - Yang, Seunghee (Email: yangseung0105@gmail.com; Github: apple313)
+- Cory Kirkland
