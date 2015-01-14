@@ -38,6 +38,6 @@ Currently hosted on AWS with elastic load balancing.
 * Dan Bunker
 * Sean Muir - seanbmuir@gmail.com
 * Mike Murphy  mike@murphy7.com
-* Sydney Shen
+* Sydney Shen - shenred176@gmail.com
 * Joseph Hoehne
 * Chris Brown smartcab@gmail.com
