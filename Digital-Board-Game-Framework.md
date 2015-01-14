@@ -10,4 +10,4 @@ We'll build the framework and libraries to allow for games to be created and pla
 * ~~Peter Anderson~~
 * Stephen McCuen
 * ~~Trevor Oakes~~
-* Cory Kirkland
+* ~~Cory Kirkland~~
