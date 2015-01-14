@@ -4,7 +4,7 @@
 - Alan Dayton (Email: alan.dayton.1@gmail.com; Github: adayton1)
 - Skyler Mitchell; Github: sm-github
 - Brent
-- Brady Kelley
+- Brady Kelley (Email: bradyjkelley@gmail.com; Github: vnom2112)
 - Adam Nelson
 - Yang, Seunghee
  
