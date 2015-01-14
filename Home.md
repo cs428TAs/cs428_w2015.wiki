@@ -5,13 +5,13 @@
 * [Rebuild a 2-D platformer in Unity](https://github.com/colindt/unity-platformer/wiki)  
 * [Scroll Thief (Ninja Puzzle/Adventure Game)](https://github.com/MouaYing/ScrollThief/wiki)
 * [Realistic Survival Game in Unity (Game-Engine)](https://github.com/kmac0443/SurvivalUnity/wiki)
+* [Prescription Verification System (Potential startup)](https://github.com/Rhionin/RxVerify/wiki)
 
 ## Kickstarter Projects
 2. (10) [BudgetTracker](https://github.com/ccmachone/BudgetTracker/wiki)
 7. (5) [Digital Board Game Framework](https://github.com/cs428TAs/cs428/wiki/Digital-Board-Game-Framework)
 11. (5) [Ninja Puzzle/Adventure Game](https://github.com/cs428TAs/cs428/wiki/Ninja-Puzzle-Adventure-Game)
 18. (7) [Bitcoin Exchange](https://github.com/cs428TAs/cs428/wiki/Bitcoin-Exchange)
-20. (7) [Prescription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
 23. (8) [Crowd Sourced Idea Repository](https://github.com/cs428TAs/cs428/wiki/Crowd-Sourced-Idea-Repository)
 27. (7) [Alaskan Tour Tracker](https://github.com/2russellsmith/Schejewel/wiki/Original-Project-Pitch)
 28. (6) [Register BYU](https://github.com/cs428TAs/cs428/wiki/Register-BYU)
