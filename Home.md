@@ -14,6 +14,7 @@
 3. (8) [Realistic Survival Game in Unity (Game-Engine)](https://github.com/cs428TAs/cs428/wiki/Realistic-Survival-Game-in-Unity-(Game-Engine))
 11. (5) [Ninja Puzzle/Adventure Game](https://github.com/cs428TAs/cs428/wiki/Ninja-Puzzle-Adventure-Game)
 18. (7) [Bitcoin Exchange](https://github.com/cs428TAs/cs428/wiki/Bitcoin-Exchange)
+20. (7) [Prescription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
 23. (8) [Crowd Sourced Idea Repository](https://github.com/cs428TAs/cs428/wiki/Crowd-Sourced-Idea-Repository)
 27. (7) [Alaskan Tour Tracker](https://github.com/2russellsmith/Schejewel/wiki/Original-Project-Pitch)
 28. (6) [Register BYU](https://github.com/cs428TAs/cs428/wiki/Register-BYU)
@@ -37,7 +38,6 @@
 16. ~~(1) [Configurable Card Game](https://github.com/cs428TAs/cs428/wiki/Configurable-Card-Game)~~
 17. ~~(4) [Timeline App](https://github.com/cs428TAs/cs428/wiki/Timeline-App)~~
 19. ~~(3) [Who Dat? (An app to remember all the people you meet)](https://github.com/cs428TAs/cs428/wiki/Who-dat%3F-(An-app-to-remember-all-the-people-you-meet))~~
-20. (7) [Prescription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
 21. ~~(8)[Social Gospel Study App](https://github.com/cs428TAs/cs428/wiki/Social-Gospel-Study-App)~~
 22. ~~(3) [YSA Tools](https://github.com/cs428TAs/cs428/wiki/YSA-Tools)~~
 24. ~~(2) [Dominion AI Competition](https://github.com/cs428TAs/cs428/wiki/Dominion-AI-Competition)~~
