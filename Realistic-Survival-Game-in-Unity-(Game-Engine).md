@@ -1,3 +1,5 @@
+[[Our Wiki|https://github.com/kmac0443/SurvivalUnity/wiki]]
+
 # Idea
 There are lots of "Survival" games where you run around with a gun and shot zombies.  This will focus instead on real survival situations (wilderness, nation collapse, emp, etc) depending on what everyone in the group is interested in.
 
