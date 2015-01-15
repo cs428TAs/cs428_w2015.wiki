@@ -10,7 +10,7 @@
 
 ## Kickstarter Projects
 2. (10) [BudgetTracker](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
-7. (5) [Digital Board Game Framework](https://github.com/cs428TAs/cs428/wiki/Digital-Board-Game-Framework)
+
 11. (5) [Ninja Puzzle/Adventure Game](https://github.com/cs428TAs/cs428/wiki/Ninja-Puzzle-Adventure-Game)
 18. (7) [Bitcoin Exchange](https://github.com/cs428TAs/cs428/wiki/Bitcoin-Exchange)
 23. (8) [Crowd Sourced Idea Repository](https://github.com/cs428TAs/cs428/wiki/Crowd-Sourced-Idea-Repository)
@@ -22,6 +22,7 @@
 
 
 1. ~~(2) [Genealogy Assistant](https://github.com/cs428TAs/cs428/wiki/Geneology-Assistant)~~
+7. ~~(5) [Digital Board Game Framework](https://github.com/cs428TAs/cs428/wiki/Digital-Board-Game-Framework)~~
 3. ~~() [HomeTeachingTracker](https://github.com/cs428TAs/cs428/wiki/HomeTeachingTracker)~~
 4. ~~(1) [ScoutingTracker (or Young Women's Personal Progress Tracker)](https://github.com/cs428TAs/cs428/wiki/ScoutingTracker-(or-Young-Women's-Personal-Progress-Tracker))~~
 5. ~~(0) [GitTracker](https://github.com/cs428TAs/cs428/wiki/GitTracker)~~
