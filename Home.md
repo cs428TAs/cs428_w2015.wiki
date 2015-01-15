@@ -8,6 +8,7 @@
 * [Prescription Verification System (Potential startup)](https://github.com/Rhionin/RxVerify/wiki)
 * [BudgetTracker](https://github.com/ccmachone/BudgetTracker/wiki)
 * [Register BYU](https://github.com/cs428TAs/cs428/wiki/Register-BYU)
+* [Devoir] (https://github.com/cdavis27/devoir/wiki)
 
 ## Kickstarter Projects
 2. (10) [BudgetTracker](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
