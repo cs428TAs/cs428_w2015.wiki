@@ -35,7 +35,7 @@ Currently hosted on AWS with elastic load balancing.
 
 # People Interested
 * Contact Keith Halterman - keithhalterman@gmail.com  
-* Dan Bunker
+* Dan Bunker - dbunked@gmail.com
 * Sean Muir - seanbmuir@gmail.com
 * Mike Murphy  mike@murphy7.com
 * Sydney Shen - shenred176@gmail.com
