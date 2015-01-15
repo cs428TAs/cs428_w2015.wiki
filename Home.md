@@ -1,7 +1,7 @@
 # Welcome to the CS-428 wiki!
 ## We will use this wiki to host the Kickstarter. After the projects have either been funded or dropped, this site will hold the links to each project's Github page.
 ## Final Projects (list final projects here as links to project wiki)
-* [Alaska Tour Tracker](https://github.com/2russellsmith/Schejewel/wiki)
+* [Schejewel](https://github.com/2russellsmith/Schejewel/wiki)
 * [Rebuild a 2-D platformer in Unity](https://github.com/colindt/unity-platformer/wiki)  
 * [Scroll Thief (Ninja Puzzle/Adventure Game)](https://github.com/MouaYing/ScrollThief/wiki)
 * [Realistic Survival Game in Unity (Game-Engine)](https://github.com/kmac0443/SurvivalUnity/wiki)
@@ -16,7 +16,7 @@
 18. (7) [Bitcoin Exchange](https://github.com/cs428TAs/cs428/wiki/Bitcoin-Exchange)
 20. (7) [Prescription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
 23. (8) [Crowd Sourced Idea Repository](https://github.com/cs428TAs/cs428/wiki/Crowd-Sourced-Idea-Repository)
-27. (7) [Alaskan Tour Tracker](https://github.com/2russellsmith/Schejewel/wiki/Original-Project-Pitch)
+27. (7) [Schejewel](https://github.com/2russellsmith/Schejewel/wiki/Original-Project-Pitch)
 28. (6) [Register BYU](https://github.com/cs428TAs/cs428/wiki/Register-BYU)
 31. (6) [Rebuild a 2-D platformer in Unity](https://github.com/cs428TAs/cs428/wiki/Rebuild-a-2-d-platformer-in-Unity)
 33. (3/7) [Ancestorcloud] (https://github.com/cs428TAs/cs428/wiki/Ancestorcloud)
