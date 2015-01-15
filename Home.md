@@ -37,6 +37,7 @@
 16. ~~(1) [Configurable Card Game](https://github.com/cs428TAs/cs428/wiki/Configurable-Card-Game)~~
 17. ~~(4) [Timeline App](https://github.com/cs428TAs/cs428/wiki/Timeline-App)~~
 19. ~~(3) [Who Dat? (An app to remember all the people you meet)](https://github.com/cs428TAs/cs428/wiki/Who-dat%3F-(An-app-to-remember-all-the-people-you-meet))~~
+20. (7) [Prescription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
 21. ~~(8)[Social Gospel Study App](https://github.com/cs428TAs/cs428/wiki/Social-Gospel-Study-App)~~
 22. ~~(3) [YSA Tools](https://github.com/cs428TAs/cs428/wiki/YSA-Tools)~~
 24. ~~(2) [Dominion AI Competition](https://github.com/cs428TAs/cs428/wiki/Dominion-AI-Competition)~~
