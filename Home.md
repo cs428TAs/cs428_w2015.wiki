@@ -16,7 +16,7 @@
 18. (7) [Bitcoin Exchange](https://github.com/cs428TAs/cs428/wiki/Bitcoin-Exchange)
 20. (7) [Prescription Verification System (Potential startup)](https://github.com/cs428TAs/cs428/wiki/Eye-prescription-verification-system)
 23. (8) [Crowd Sourced Idea Repository](https://github.com/cs428TAs/cs428/wiki/Crowd-Sourced-Idea-Repository)
-27. (7) [Schejewel](https://github.com/2russellsmith/Schejewel/wiki/Original-Project-Pitch)
+27. (7) [Schejewel](https://github.com/cs428TAs/cs428/wiki/Schejewel)
 28. (6) [Register BYU](https://github.com/cs428TAs/cs428/wiki/Register-BYU)
 31. (6) [Rebuild a 2-D platformer in Unity](https://github.com/cs428TAs/cs428/wiki/Rebuild-a-2-d-platformer-in-Unity)
 33. (3/7) [Ancestorcloud] (https://github.com/cs428TAs/cs428/wiki/Ancestorcloud)
