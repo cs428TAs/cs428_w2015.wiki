@@ -7,7 +7,6 @@
 * [Realistic Survival Game in Unity (Game-Engine)](https://github.com/kmac0443/SurvivalUnity/wiki)
 * [Prescription Verification System (Potential startup)](https://github.com/Rhionin/RxVerify/wiki)
 * [BudgetTracker](https://github.com/ccmachone/BudgetTracker/wiki)
-* [Register BYU](https://github.com/cs428TAs/cs428/wiki/Register-BYU)
 * [Devoir] (https://github.com/cdavis27/devoir/wiki)
 
 ## Kickstarter Projects
