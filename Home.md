@@ -9,6 +9,7 @@
 * [BudgetTracker](https://github.com/ccmachone/BudgetTracker/wiki)
 * [Devoir] (https://github.com/cdavis27/devoir/wiki)
 * [Ancestorcloud] (https://github.com/mikeyamadeo/byucs428/wiki/Ancestorcloud-Wiki)
+* [Bitcoin Exchange] (https://github.com/film42/bitcoin-exchange/wiki)
 
 ## Kickstarter Projects
 2. (10) [BudgetTracker](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
