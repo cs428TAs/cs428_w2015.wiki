@@ -11,6 +11,7 @@
 * [Ancestorcloud] (https://github.com/mikeyamadeo/byucs428/wiki/Ancestorcloud-Wiki)
 * [Bitcoin Exchange] (https://github.com/film42/bitcoin-exchange/wiki)
 * [Crowd Sourced Idea Repository] (https://github.com/ajgoda90/Seedit/wiki)
+
 ## Kickstarter Projects
 2. (10) [BudgetTracker](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
 3. (8) [Realistic Survival Game in Unity (Game-Engine)](https://github.com/cs428TAs/cs428/wiki/Realistic-Survival-Game-in-Unity-(Game-Engine))
