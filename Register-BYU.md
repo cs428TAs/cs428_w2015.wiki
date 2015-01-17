@@ -25,10 +25,10 @@ Currently hosted on AWS with elastic load balancing.
 (Amazon is sponsoring the project by giving us unlimited free AWS)  
 
 # Work to be done
-* Modify for mobile
+--* Modify for mobile--
 * Show classes that meet graduation requirements
 * Support multiple semesters
-* Add links to Syllabus 
+--* Add links to Syllabus-- 
 * 4 year planning 
 * Create an go-viral / Adoption plan 
 * Brainstorm and make the registration experience even better 
