@@ -11,6 +11,7 @@
 * [Ancestorcloud] (https://github.com/mikeyamadeo/byucs428/wiki/Ancestorcloud-Wiki)
 * [Bitcoin Exchange] (https://github.com/film42/bitcoin-exchange/wiki)
 * [Crowd Sourced Idea Repository] (https://github.com/ajgoda90/Seedit/wiki)
+* [Register BYU] (https://github.com/masian/CS-428-Register-BYU/wiki)
 
 ## Kickstarter Projects
 2. (10) [BudgetTracker](https://github.com/cs428TAs/cs428/wiki/BudgetTracker)
