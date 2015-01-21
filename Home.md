@@ -7,7 +7,7 @@
 * [Realistic Survival Game in Unity (Game-Engine)](https://github.com/kmac0443/SurvivalUnity/wiki)
 * [Prescription Verification System (Potential startup)](https://github.com/Rhionin/RxVerify/wiki)
 * [BudgetTracker](https://github.com/ccmachone/BudgetTracker/wiki)
-* [Devoir] (https://github.com/cdavis27/devoir/wiki)
+* [Devoir] (https://github.com/devoir/wiki/wiki)
 * [Ancestorcloud] (https://github.com/mikeyamadeo/byucs428/wiki/Ancestorcloud-Wiki)
 * [Bitcoin Exchange] (https://github.com/film42/bitcoin-exchange/wiki)
 * [Crowd Sourced Idea Repository] (https://github.com/ajgoda90/Seedit/wiki)
