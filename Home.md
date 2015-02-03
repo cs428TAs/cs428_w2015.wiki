@@ -5,7 +5,7 @@
 * [Rebuild a 2-D platformer in Unity](https://github.com/colindt/unity-platformer/wiki)  
 * [Scroll Thief (Ninja Puzzle/Adventure Game)](https://github.com/MouaYing/ScrollThief/wiki)
 * [Realistic Survival Game in Unity (Game-Engine)](https://github.com/kmac0443/SurvivalUnity/wiki)
-* [Prescription Verification System (Potential startup)](https://github.com/Rhionin/RxVerify/wiki)
+* [Prescription Verification System](https://github.com/Rhionin/RxVerify/wiki)
 * [BudgetTracker](https://github.com/ccmachone/BudgetTracker/wiki)
 * [Devoir] (https://github.com/devoir/wiki/wiki)
 * [Ancestorcloud] (https://github.com/mikeyamadeo/byucs428/wiki/Ancestorcloud-Wiki)
