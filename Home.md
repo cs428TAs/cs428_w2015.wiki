@@ -2,7 +2,7 @@
 ## We will use this wiki to host the Kickstarter. After the projects have either been funded or dropped, this site will hold the links to each project's Github page.
 ## Final Projects (list final projects here as links to project wiki)
 * [Schejewel](https://github.com/2russellsmith/Schejewel/wiki)
-* [Rebuild a 2-D platformer in Unity](https://github.com/colindt/unity-platformer/wiki)  
+* [Vertigo](https://github.com/colindt/unity-platformer/wiki)  
 * [Scroll Thief (Ninja Puzzle/Adventure Game)](https://github.com/MouaYing/ScrollThief/wiki)
 * [Realistic Survival Game in Unity (Game-Engine)](https://github.com/kmac0443/SurvivalUnity/wiki)
 * [Prescription Verification System](https://github.com/Rhionin/RxVerify/wiki)
