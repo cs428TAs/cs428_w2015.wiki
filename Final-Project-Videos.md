@@ -1,5 +1,6 @@
 # Final Project Videos
-Add your team name to this list, make your team name a hyperlink to your video, include the length of the video in parentheses
+Add your team name to this list, make your team name a hyperlink to your video, include the length of the video in parentheses.
+
 1. Put (min:sec)
 2. links (min:sec)
 3. to (min:sec)
