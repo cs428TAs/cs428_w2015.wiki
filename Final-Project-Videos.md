@@ -8,5 +8,5 @@ Add your team name to this list, make your team name a hyperlink to your video, 
 5. [Devoir] (https://www.youtube.com/watch?v=R4tJ83WQOG0) (3:00)
 0. [BudgetTracker](https://drive.google.com/file/d/0B2PVXtdQHg0aWHRqMXRWUzctc0E/view?usp=sharing) (3:25)
 7. [Scroll Thief](https://youtu.be/RmgsUSxPCCs) (3:12)
-8. [Register BYU] (http://youtu.be/mE9LeHeNwJU)(3:08)
+8. [Register BYU] (http://youtu.be/mE9LeHeNwJU) (3:08)
 9. here (min:sec)
